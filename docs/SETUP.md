@@ -34,23 +34,16 @@ docker compose ps
 
 PostgreSQL and Redis bind to loopback only; they are not exposed on public network interfaces by this configuration.
 
-## 4. Run the application
+## 4. Build and run
+
+The current `package.json` defines `build`, `dev`, and `start`.
 
 ```bash
 npm run build
 npm run dev
 ```
 
-The API and web ports depend on the application configuration. Check the startup output and health endpoint before relying on the service.
-
-## 5. Tests
-
-```bash
-npm test
-npm run lint
-```
-
-Run only scripts that are defined in the current `package.json`.
+After a successful build, use `npm start` to run the compiled application.
 
 ## Security notes
 
